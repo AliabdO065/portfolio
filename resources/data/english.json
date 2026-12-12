@@ -1,0 +1,63 @@
+{
+  "settings": {
+    "brand": {
+      "ar": "أعمالي",
+      "en": "My Work"
+    },
+    "role": {
+      "ar": "تصميم وتطوير مواقع وأنظمة أعمال",
+      "en": "Web design, development & business systems"
+    },
+    "hero_title": {
+      "ar": "أهلًا بيك في مساحتي",
+      "en": "Welcome to my creative space"
+    },
+    "hero_description": {
+      "ar": "مواقع وتجارب رقمية بشكل يليق بشغلك. من الموقع التعريفي لحد لوحة التحكم ونظام إدارة الأعمال، كل تفصيلة بتخدم هدفك.",
+      "en": "Digital experiences designed around your business. From a clear business website to a custom dashboard or management system, every detail serves a purpose."
+    },
+    "about": {
+      "ar": "بشتغل على تصميم وتطوير مواقع وأنظمة بتجمع بين الشكل الواضح والاستخدام السهل. هنا مجموعة من المشاريع والنماذج اللي اشتغلت عليها، تقدر تستكشفها وتشوف تفاصيل كل تجربة.",
+      "en": "I design and develop websites and business systems that combine a distinctive look with an intuitive experience. Explore selected projects and demos, and discover the thinking behind each one."
+    },
+    "services": {
+      "ar": "مواقع تعريفية | حضور واضح لنشاطك، بتصميم متجاوب ومحتوى سهل التصفح.\nمواقع مع لوحة تحكم | عدّل المحتوى والصور والروابط بنفسك، من مكان واحد.\nأنظمة إدارة الأعمال | أدوات لتنظيم شغلك، بصلاحيات وشاشات مناسبة لاحتياجاتك.\nتطوير وتحسين المواقع | تحسين الشكل وتجربة الاستخدام والأداء، وتجهيز الموقع لمحركات البحث.",
+      "en": "Business websites | A clear digital presence, responsive design and content that is easy to explore.\nWebsites with dashboards | Update your content, images and links from a simple control panel.\nBusiness management systems | Tools to organize your work, with permissions and screens suited to your needs.\nWebsite improvements | Better design, usability and performance, with a structure ready for search engines."
+    },
+    "skills": {
+      "ar": "PHP, Laravel, Vue, JavaScript, SQLite, MySQL, UI / UX",
+      "en": "PHP, Laravel, Vue, JavaScript, SQLite, MySQL, UI / UX"
+    },
+    "seo_title": {
+      "ar": "أعمالي | تصميم وتطوير مواقع وأنظمة أعمال",
+      "en": "My Work | Websites, design & business systems"
+    },
+    "seo_description": {
+      "ar": "استكشف نماذج من أعمال تصميم وتطوير المواقع ولوحات التحكم وأنظمة إدارة الأعمال، وتواصل لمناقشة مشروعك القادم.",
+      "en": "Explore website, dashboard and business management projects. Discover the work and get in touch about your next digital project."
+    }
+  },
+  "projects": {
+    "tcf-academy": {
+      "title": "TCF Academy by Sara",
+      "excerpt": "A French learning academy with three languages, booking and a private student area.",
+      "body": "A development demo for online French tuition and TCF preparation.\n\nThe website supports Arabic, French and English, with course and content administration, bookings and staged client reviews.\n\nIt includes student accounts and controlled access to course material. Payments and external email require provider configuration before activation.\n\nThis is a local development example, not a claim of commercial operation or student results.",
+      "client": "Development demo",
+      "location": "Online",
+      "image_alt": "TCF Academy website interface"
+    },
+    "dar-al-hail": {
+      "title": "Dar Al Hail — Restaurant Experience",
+      "excerpt": "A warm restaurant identity, a dynamic menu and an inviting way to explore the dishes.",
+      "body": "A restaurant website concept for Bahrain, focused on dish photography and an easy-to-explore categorized menu.\n\nMenu items, prices and photos are managed through a dashboard, with Arabic and English support.\n\nShown as a design and development demo, not a verified operating restaurant or client testimonial.",
+      "client": "Development demo",
+      "location": "Bahrain — demo",
+      "image_alt": "Dar Al Hail restaurant website"
+    }
+  },
+  "categories": {
+    "business-websites": "Business websites",
+    "education": "Education",
+    "business-systems": "Business systems"
+  }
+}
